@@ -1,8 +1,8 @@
 import User from '../models/User.js';
 import jwt from 'jsonwebtoken';
-
+// Middleware to protect routes
 export const protect = async (req, res, next) => {
-  let token;
+  let token; 
 
   if (req.headers.authorization && req.headers.authorization.startsWith('Bearer')) {
     try {
